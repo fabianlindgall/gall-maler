@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kontakt | Gall Maler und Stuckateur</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Kontakt zu Maler Gall GmbH.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>(function(){var f=/[?&]intro\b/.test(location.search),s=null;try{s=sessionStorage.getItem('gallIntro')}catch(e){}
+if((s&&!f)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;try{sessionStorage.setItem('gallIntro','1')}catch(e){}
+var d=document.documentElement;d.classList.add('intro');
+var L=['house','wall','leaf','gall','sub','line','slogan'],h='<div class="ibg"></div><div class="istage" id="istage">';
+for(var i=0;i<L.length;i++)h+='<img class="il il-'+L[i]+'" src="intro/l-'+L[i]+'.png" alt="">';
+h+='<span class="iroll"></span></div>';
+var o=document.createElement('div');o.id='intro';o.setAttribute('aria-hidden','true');o.innerHTML=h;document.body.insertBefore(o,document.body.firstChild);
+var st=o.querySelector('.istage'),done=false,t1,t2;
+function end(){if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);
+ var lg=document.querySelector('.logo img');var r=st.getBoundingClientRect();
+ if(lg){var q=lg.getBoundingClientRect();st.style.transform='translate('+(q.left-r.left)+'px,'+(q.top-r.top)+'px) scale('+(q.width/r.width)+')'}
+ o.classList.add('fly');setTimeout(function(){d.classList.remove('intro');o.classList.add('gone')},750);setTimeout(function(){o.remove()},1250)}
+function go(){o.classList.add('go');t1=setTimeout(end,3000)}
+var imgs=o.querySelectorAll('img'),n=0;function c(){if(++n===imgs.length)go()}
+for(var j=0;j<imgs.length;j++){if(imgs[j].complete)c();else{imgs[j].onload=c;imgs[j].onerror=c}}
+t2=setTimeout(function(){if(!o.classList.contains('go'))go()},1500);
+o.addEventListener('click',end);addEventListener('keydown',function(){if(o.isConnected)end()},{once:true})})();</script>
+<header id="hdr">
+  <div class="hbar">
+    <a class="logo" href="index.html" aria-label="Gall Maler und Stuckateur, zur Startseite"><img src="logo.png" width="900" height="239" alt="Gall Maler und Stuckateur, Wir machen Altbau zukunftsfähig"></a>
+    <button class="burger" aria-label="Menü öffnen" aria-expanded="false" id="burger"><span></span><span></span><span></span></button>
+    <nav id="nav">
+      <div class="dd"><a href="leistungen.html">Leistungen</a><div class="ddm"><a href="leistung-energetische-sanierung.html">Energetische Sanierung</a><a href="leistung-altbestand-denkmalschutz.html">Altbestand und Denkmalschutz</a><a href="leistung-schimmel-feuchteschaeden.html">Schimmel- und Feuchteschäden</a><a href="leistung-innenausbau.html">Innenausbau</a><a href="leistung-designboeden.html">Designböden</a><a href="leistung-flaechenheizungen.html">Flächenheizungen</a><a href="leistung-lueftungsanlagen.html">Lüftungsanlagen</a><a href="leistung-malerarbeiten.html">Malerarbeiten</a><a href="leistung-fugenlose-spachteln.html">Fugenlose Spachteln</a><a href="leistung-kreative-oberflaechen.html">Kreative Oberflächen</a></div></div>
+      <a href="leistung-energetische-sanierung.html">Energetisch sanieren</a>
+      <a href="projekte.html">Projekte</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="team.html">Team</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+      <a class="btn hphone" href="tel:+4964022159">06402 2159</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="band phead"><div class="wrap"><p class="crumb"><a href="index.html">Start</a> / Kontakt</p><h1>Kontakt</h1><p class="lead">Wir beraten Sie gern vor Ort, unverbindlich und ehrlich.</p></div></section>
+<section class="band tight"><div class="wrap split top">
+  <div class="cinfo"><dl><dt>Firma</dt><dd>Maler Gall GmbH</dd><dt>Adresse</dt><dd>Waldstraße 3<br>35410 Hungen-Langd</dd><dt>Telefon</dt><dd><a href="tel:+4964022159">06402 2159</a></dd><dt>Telefax</dt><dd>06402 2381</dd><dt>E-Mail</dt><dd><a href="mailto:info@maler-gall.de">info@maler-gall.de</a></dd></dl>
+  <div class="tip"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12"/><path d="M15 13v8M15 9v.5"/></svg><div><b>Schöner wohnen und Steuern sparen</b><p>Lohnkosten für Handwerkerleistungen können Sie zu 20 Prozent von der Steuer absetzen, bis zu 1.200 Euro im Jahr. Wichtig sind eine Rechnung mit ausgewiesenen Lohnkosten und die Zahlung per Überweisung.</p></div></div></div>
+  <form id="form">
+    <label for="f-name">Name<input id="f-name" name="name" required autocomplete="name"></label>
+    <label for="f-tel">Telefon<input id="f-tel" name="tel" type="tel" autocomplete="tel"></label>
+    <label class="full" for="f-mail">E-Mail<input id="f-mail" name="mail" type="email" required autocomplete="email"></label>
+    <label class="full" for="f-topic">Worum geht es?<select id="f-topic" name="topic"><option value="">Bitte wählen</option><option value="energetische-sanierung">Energetische Sanierung</option><option value="altbestand-denkmalschutz">Altbestand und Denkmalschutz</option><option value="schimmel-feuchteschaeden">Schimmel- und Feuchteschäden</option><option value="innenausbau">Innenausbau</option><option value="designboeden">Designböden</option><option value="flaechenheizungen">Flächenheizungen</option><option value="lueftungsanlagen">Lüftungsanlagen</option><option value="malerarbeiten">Malerarbeiten</option><option value="fugenlose-spachteln">Fugenlose Spachteln</option><option value="kreative-oberflaechen">Kreative Oberflächen</option><option value="sonst">Sonstiges</option></select></label>
+    <label class="full" for="f-msg">Ihre Nachricht<textarea id="f-msg" name="msg" placeholder="Zum Beispiel: Einfamilienhaus von 1965, Fassade ca. 180 m², Dämmung und neuer Putz"></textarea></label>
+    <div class="full"><button class="btn" type="submit">Anfrage senden</button></div>
+    <p class="ok full" id="ok" hidden>Danke! In dieser Vorschau ist das Formular noch nicht angebunden. Bitte rufen Sie uns unter 06402 2159 an.</p>
+  </form>
+</div></section>
+</main>
+<footer class="band">
+  <div class="wrap">
+    <div><b>Maler Gall GmbH</b>Waldstraße 3<br>35410 Hungen-Langd<br>Telefon 06402 2159<br>Telefax 06402 2381<br><a href="mailto:info@maler-gall.de">info@maler-gall.de</a></div>
+    <div><b>Leistungen</b><a href="leistung-energetische-sanierung.html">Energetische Sanierung</a><a href="leistung-altbestand-denkmalschutz.html">Altbestand und Denkmalschutz</a><a href="leistung-schimmel-feuchteschaeden.html">Schimmel- und Feuchteschäden</a><a href="leistung-innenausbau.html">Innenausbau</a><a href="leistung-designboeden.html">Designböden</a></div>
+    <div><b>&nbsp;</b><a href="leistung-flaechenheizungen.html">Flächenheizungen</a><a href="leistung-lueftungsanlagen.html">Lüftungsanlagen</a><a href="leistung-malerarbeiten.html">Malerarbeiten</a><a href="leistung-fugenlose-spachteln.html">Fugenlose Spachteln</a><a href="leistung-kreative-oberflaechen.html">Kreative Oberflächen</a></div>
+    <div><b>Unternehmen</b><a href="projekte.html">Projekte</a><a href="ueber-uns.html">Über uns</a><a href="team.html">Team</a><a href="kontakt.html">Kontakt</a><a href="impressum.html">Impressum</a><a href="impressum.html#datenschutz">Datenschutz</a></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
