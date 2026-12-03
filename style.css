@@ -468,19 +468,19 @@ a.proj{text-decoration:none;color:inherit}
 html.intro,html.intro body{overflow:hidden}
 html.intro .logo img{visibility:hidden}
 #intro{position:fixed;inset:0;z-index:1000;cursor:pointer}
-#intro .ibg{position:absolute;inset:0;background:var(--bg);transition:opacity .5s ease .35s}
+#intro .ibg{position:absolute;inset:0;background:var(--bg);transition:opacity .45s ease}
 #intro .istage{position:absolute;left:50%;top:50%;width:min(88vw,820px);aspect-ratio:900/239;transform-origin:0 0;translate:-50% -50%;transition:transform .75s cubic-bezier(.65,0,.35,1)}
 #intro .il{position:absolute;inset:0;width:100%;height:100%;opacity:0}
 #intro.go .il{opacity:1;animation:.6s cubic-bezier(.3,.7,.2,1) both}
-#intro.go .il-house{animation-name:iRoof;animation-delay:2.25s;animation-duration:.45s}
-#intro.go .il-wall{animation-name:iUp;animation-delay:2.45s;animation-duration:.45s}
-#intro.go .il-leaf{animation-name:iLeaf;animation-delay:2.7s;animation-duration:.5s}
-#intro.go .il-gall{animation-name:iWipe;animation-delay:2.9s;animation-duration:.45s;animation-timing-function:linear}
-#intro.go .il-sub{animation-name:iWipe;animation-delay:3.3s;animation-duration:.3s}
-#intro.go .il-line{animation-name:iWipe;animation-delay:3.45s;animation-duration:.3s}
-#intro.go .il-slogan{animation-name:iFade;animation-delay:3.55s;animation-duration:.4s}
+#intro.go .il-house{animation-name:iRoof;animation-delay:.9s;animation-duration:.45s}
+#intro.go .il-wall{animation-name:iUp;animation-delay:1.1s;animation-duration:.45s}
+#intro.go .il-leaf{animation-name:iLeaf;animation-delay:1.35s;animation-duration:.5s}
+#intro.go .il-gall{animation-name:iWipe;animation-delay:1.55s;animation-duration:.45s;animation-timing-function:linear}
+#intro.go .il-sub{animation-name:iWipe;animation-delay:1.95s;animation-duration:.3s}
+#intro.go .il-line{animation-name:iWipe;animation-delay:2.1s;animation-duration:.3s}
+#intro.go .il-slogan{animation-name:iFade;animation-delay:2.2s;animation-duration:.4s}
 #intro .iroll{position:absolute;top:3%;height:56%;width:2.4%;left:38.5%;border-radius:6px;background:linear-gradient(90deg,#24402E,#4f7a5c 45%,#2E4D38);box-shadow:2px 0 6px rgba(0,0,0,.2);opacity:0}
-#intro.go .iroll{animation:iRoll .45s linear 2.9s both}
+#intro.go .iroll{animation:iRoll .45s linear 1.55s both}
 @keyframes iRoof{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes iUp{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes iLeaf{from{clip-path:circle(0 at 23% 94%)}to{clip-path:circle(40% at 23% 94%)}}
@@ -492,8 +492,7 @@ html.intro .logo img{visibility:hidden}
 #intro.fly .iroll{display:none}
 #intro .iboards{position:absolute;inset:0;overflow:hidden}
 #intro .iboards b{position:absolute;box-sizing:border-box;border:1.5px solid rgba(36,64,46,.6);border-radius:2px;background:#7E9C78 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .25 0 0 0 0 .18 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 -2px 3px rgba(0,0,0,.12);opacity:0}
-#intro.go .iboards b{animation:iBoard .4s cubic-bezier(.3,.8,.3,1.15) var(--d) both}
-#intro.off .iboards b{animation:iBoardOff .4s cubic-bezier(.5,0,.8,.4) var(--d2) both}
+#intro.go .iboards b{animation:iBoard .4s cubic-bezier(.3,.8,.3,1.15) var(--d) both,iBoardOff .4s cubic-bezier(.5,0,.8,.4) calc(var(--d) + 1.55s) forwards}
 @keyframes iBoardOff{from{opacity:1;transform:none}to{opacity:0;transform:translateY(26px) rotate(2deg) scale(.95)}}
 @keyframes iBoard{from{opacity:0;transform:translateY(-18px) scale(.94)}to{opacity:1;transform:none}}
 #intro .iputz{position:absolute;left:50%;top:50%;width:min(96vw,980px);aspect-ratio:980/400;translate:-50% -50%;border-radius:6px;background:#F1EBDF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.6' numOctaves='1' seed='4'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.6'%3E%3CfeDistantLight azimuth='225' elevation='52'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23p)' opacity='.55'/%3E%3C/svg%3E");background-blend-mode:multiply;box-shadow:0 0 0 1px rgba(36,64,46,.25),0 10px 30px rgba(0,0,0,.28),inset 0 0 0 3px rgba(255,255,255,.35);clip-path:polygon(0 0,0 0,-20% 100%,-20% 100%);transition:opacity .45s ease .2s}
