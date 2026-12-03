@@ -139,3 +139,8 @@ addEventListener('keydown',e=>{if(!bg.hidden&&e.key==='Escape')close()})})();
 const set=m=>{sc.dataset.mode=m;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m))};
 bs.forEach(b=>b.addEventListener('click',()=>{auto=false;set(b.dataset.m)}));
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(auto)set(sc.dataset.mode==='sommer'?'winter':'sommer')},7000)})();
+/* Team: Kachel antippen zeigt Spezialisierung (bleibt in der Kachel) */
+(()=>{const ms=[...document.querySelectorAll('.mate.flip')];if(!ms.length)return;
+const tog=m=>{const o=!m.classList.contains('open');ms.forEach(x=>{x.classList.remove('open');x.setAttribute('aria-expanded','false')});if(o){m.classList.add('open');m.setAttribute('aria-expanded','true')}};
+ms.forEach(m=>{m.addEventListener('click',()=>{if(matchMedia('(hover:hover)').matches)return;tog(m)});m.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog(m)}})});
+document.addEventListener('click',e=>{if(!e.target.closest('.mate.flip'))ms.forEach(x=>{x.classList.remove('open');x.setAttribute('aria-expanded','false')})})})();
