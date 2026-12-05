@@ -610,3 +610,17 @@ html.intro .logo img{visibility:hidden}
 @keyframes iSwipe{from{clip-path:polygon(0 0,0 0,-8% 100%,-8% 100%)}to{clip-path:polygon(0 0,108% 0,100% 100%,0 100%)}}
 @keyframes iSwipeR{from{clip-path:polygon(100% 0,108% 0,108% 100%,100% 100%)}to{clip-path:polygon(-8% 0,100% 0,100% 100%,0 100%)}}
 @keyframes iSwipeOff{from{opacity:1}to{opacity:0}}
+/* Planung: Vorher/Nachher-Slider */
+.planung .vision{font:600 clamp(24px,2.6vw,32px)/1.25 var(--hf);color:var(--green);margin:24px 0 0;max-width:20em}
+.ba-fig{margin:0}
+.ba{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#d9d2c5;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize;box-shadow:0 18px 40px -24px rgba(30,42,34,.45)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.ba .ba-vor{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.35);pointer-events:none}
+.ba-knob{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.ba-knob svg{width:22px;height:22px;fill:none;stroke:var(--green);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ba-tag{position:absolute;top:14px;padding:5px 12px;border-radius:30px;background:rgba(30,42,34,.72);color:#fff;font-weight:700;font-size:13px;letter-spacing:.02em;pointer-events:none}
+.ba-tag.l{left:14px}.ba-tag.r{right:14px}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;pointer-events:none}
+.ba:has(.ba-range:focus-visible){outline:3px solid var(--sage);outline-offset:3px}
+.ba-fig figcaption{margin-top:12px;font-size:14px;line-height:1.5;color:var(--muted)}

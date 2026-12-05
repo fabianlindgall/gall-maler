@@ -144,3 +144,13 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(a
 const tog=m=>{const o=!m.classList.contains('open');ms.forEach(x=>{x.classList.remove('open');x.setAttribute('aria-expanded','false')});if(o){m.classList.add('open');m.setAttribute('aria-expanded','true')}};
 ms.forEach(m=>{m.addEventListener('click',()=>{if(matchMedia('(hover:hover)').matches)return;tog(m)});m.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog(m)}})});
 document.addEventListener('click',e=>{if(!e.target.closest('.mate.flip'))ms.forEach(x=>{x.classList.remove('open');x.setAttribute('aria-expanded','false')})})})();
+
+/* Vorher/Nachher-Slider (Maus + Touch + Tastatur) */
+(()=>{document.querySelectorAll('.ba').forEach(b=>{const r=b.querySelector('.ba-range');let drag=false,sx=0,sy=0,dec=false;
+const set=v=>{v=Math.max(0,Math.min(100,v));b.style.setProperty('--p',v+'%');r.value=Math.round(v)};
+const at=x=>{const k=b.getBoundingClientRect();set((x-k.left)/k.width*100)};
+b.addEventListener('pointerdown',e=>{drag=true;sx=e.clientX;sy=e.clientY;dec=e.pointerType==='mouse';if(dec){at(e.clientX);b.setPointerCapture(e.pointerId)}});
+b.addEventListener('pointermove',e=>{if(!drag)return;if(!dec){const dx=Math.abs(e.clientX-sx),dy=Math.abs(e.clientY-sy);if(dx<6&&dy<6)return;if(dy>dx){drag=false;return}dec=true;try{b.setPointerCapture(e.pointerId)}catch(_){}}at(e.clientX)});
+const end=e=>{if(drag&&!dec&&e.type==='pointerup')at(e.clientX);drag=false};
+b.addEventListener('pointerup',end);b.addEventListener('pointercancel',()=>{drag=false});
+r.addEventListener('input',()=>set(+r.value));});})();
